@@ -6,7 +6,7 @@
 
 ## 下載與安裝
 
-1. 登入有存取權的 GitHub 帳戶，點擊上方的下載連結。也可在檔案清單選擇 [All-Holo-Frame-Care-1.0.0-Windows-x64.zip](All-Holo-Frame-Care-1.0.0-Windows-x64.zip)，再點 **Download raw file**。
+1. 點擊上方的下載連結即可取得安裝包，無需登入 GitHub。也可在檔案清單選擇 [All-Holo-Frame-Care-1.0.0-Windows-x64.zip](All-Holo-Frame-Care-1.0.0-Windows-x64.zip)，再點 **Download raw file**。
 2. 完整解壓縮，保留所有子目錄。工具已附 ADB 和 Windows 執行環境。電腦仍需安裝主板 USB 驅動，相框需支援 root ADB 和 Python 3.10 以上。
 3. 保持相框供電穩定，用 USB 資料線連接電腦，雙擊 `AllHoloFrameCare.exe`。若找不到設備，確認 USB 連線後按 **F5**。
 4. 按主板序列號選取目標相框。新板選「安装程序」，已有相容舊版則選「更新程序」。核對變更預覽後再執行，完成前請勿斷電。
