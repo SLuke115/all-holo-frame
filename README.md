@@ -2,11 +2,11 @@
 
 適用於 **Rockchip RV1126B · ARM64 · 原廠 Damon Linux** 相框。
 
-[下載 Windows 64 位元安裝工具](https://github.com/SLuke115/all-holo-frame/releases/latest) · [檔案校驗值](SHA256SUMS.txt)
+[下載 Windows 64 位元安裝工具（99.1 MiB）](https://github.com/SLuke115/all-holo-frame/raw/refs/heads/main/All-Holo-Frame-Care-1.0.0-Windows-x64.zip) · [檔案校驗值](SHA256SUMS.txt)
 
 ## 下載與安裝
 
-1. 在 **Releases → Assets** 選擇 `All-Holo-Frame-Care-1.0.0-Windows-x64.zip`。GitHub 自動產生的 **Source code** 壓縮檔僅含此倉庫的說明及校驗檔。
+1. 登入有存取權的 GitHub 帳戶，點擊上方的下載連結。也可在檔案清單選擇 [All-Holo-Frame-Care-1.0.0-Windows-x64.zip](All-Holo-Frame-Care-1.0.0-Windows-x64.zip)，再點 **Download raw file**。
 2. 完整解壓縮，保留所有子目錄。工具已附 ADB 和 Windows 執行環境。電腦仍需安裝主板 USB 驅動，相框需支援 root ADB 和 Python 3.10 以上。
 3. 保持相框供電穩定，用 USB 資料線連接電腦，雙擊 `AllHoloFrameCare.exe`。若找不到設備，確認 USB 連線後按 **F5**。
 4. 按主板序列號選取目標相框。新板選「安装程序」，已有相容舊版則選「更新程序」。核對變更預覽後再執行，完成前請勿斷電。
@@ -31,7 +31,7 @@
 | QML（Qt Quick） | 在相框螢幕顯示配網二維碼 |
 | POSIX Shell | Linux 開機時啟動相框服務 |
 
-安裝包包含執行所需的腳本、模型及程式庫。此處不提供開發工程、測試程式或獨立源碼包。語音服務金鑰及 Wi-Fi 密碼請在設備配網後自行設定，請勿上傳至倉庫。
+安裝包包含執行所需的腳本、模型及程式庫。此處不提供開發工程、測試程式或獨立源碼包。配網時在手機輸入 Wi-Fi 密碼，語音服務金鑰則在連線後設定。請勿將憑證上傳至倉庫。
 
 ## 檔案校驗
 
